@@ -2,7 +2,7 @@
 
 * #### MINI3
 
-  Við notuðum þetta PHP Application sem grunn á vefappinu okkar
+  Við notuðum þetta PHP Application sem grunn á vefappinu okkar. [Hérna er slóð á betri útskýringar og uppsetning á Mini3 eftir panique](https://github.com/panique/mini3/blob/master/README.md).
 
 
 * #### Steam API
