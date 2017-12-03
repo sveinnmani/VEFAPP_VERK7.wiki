@@ -4,6 +4,6 @@
 
 **More info**
 
-* [Idea](https://github.com/sveinnmani/VEFAPP_VERK7/wiki/Idea)
+* [Hlutir](https://github.com/sveinnmani/VEFAPP_VERK7/wiki/Bjargir)
 
 
